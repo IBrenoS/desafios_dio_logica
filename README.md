@@ -19,4 +19,4 @@ O objetivo principal deste repositório é compartilhar os desafios de lógica q
 
 Se você tiver alguma sugestão de melhoria para os códigos ou soluções alternativas para os desafios, sinta-se à vontade para abrir uma *issue* ou enviar um *pull request*. Sua contribuição é muito bem-vinda!
 
-Agradeço por visitar meu repositório! Espero que os desafios aqui compartilhados possam ser úteis e inspiradores para sua própria jornada de aprendizado.
+
